@@ -4,6 +4,8 @@ File        : db.js
 Project     : DevPilot AI
 --------------------------------------------------------------
 
+
+
 Purpose:
 Creates and manages the connection between our Node.js
 application and MongoDB.
